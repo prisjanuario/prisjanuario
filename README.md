@@ -4,15 +4,17 @@
 
 ### About me
 
-Designer solving complex problems for global markets. My background in Social Sciences gives me a unique perspective on human behavior, which I use to design experiences that simplify cognitive load, reduce friction, and build user confidence. Additionally, my code literacy ensures that every interface I design is optimized for realistic engineering implementation.
+AI Product Builder with a UX and design background. I build AI products around how people actually behave, cutting friction and building user confidence. I take ideas from research to shipped code, building end to end with Claude.
 
 ### Tech stack
 <p align="left">
+  <img src="https://img.shields.io/badge/Claude-B497D6?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-B497D6?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-B497D6?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-B497D6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-B497D6?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-B497D6?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-B497D6?style=for-the-badge&logo=css&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-B497D6?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-B497D6?style=for-the-badge&logo=react&logoColor=white" />
 </p>
 
 </td>
