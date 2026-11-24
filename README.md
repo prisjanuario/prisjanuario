@@ -10,11 +10,8 @@ AI Product Builder with a UX and design background. I build AI products around h
 <p align="left">
   <img src="https://img.shields.io/badge/Claude-B497D6?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/React-B497D6?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-B497D6?style=for-the-badge&logo=react&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-B497D6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-B497D6?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-B497D6?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-B497D6?style=for-the-badge&logo=css&logoColor=white" />
 </p>
 
 </td>
