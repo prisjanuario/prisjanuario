@@ -1,23 +1,3 @@
-<table border="0" cellspacing="0" cellpadding="20">
-<tr>
-<td width="100%" valign="top">
-
-### About me
-
-AI Product Builder with a UX and design background. I build AI products around how people actually behave, cutting friction and building user confidence. I take ideas from research to shipped code, building end to end with Claude.
-
-### Tech stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Claude-B497D6?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-B497D6?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-B497D6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-B497D6?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-
-</td>
-</tr>
-</table>
-
 <div align="center">
 
 ![Pixel Divider](https://cutekawaiiresources.wordpress.com/wp-content/uploads/2014/08/uno_divider_by_raid0u-d5ch5z0.gif)
